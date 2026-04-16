@@ -1,0 +1,19 @@
+{
+  "analysis_id": "f8eb0757-6e00-4399-8a94-7862fb7a651f",
+  "request_id": "REQ_CLIENT_44_114_1774757016240",
+  "status": "DONE",
+  "ai_result": "REJECT",
+  "rating": null,
+  "is_reject": true,
+  "rejection_report": "Le rapport médical révèle un diagnostic confirmé de cancer nécessitant une prise en charge spécialisée, ce qui représente une condition médicale grave et potentiellement invalidante. Cette maladie active impose des soins continus, des traitements potentiellement lourds (chimiothérapie, radiothérapie ou chirurgie) ainsi qu’un suivi médical régulier, souvent associé à un risque accru de complications à court et moyen terme. Bien que le protocole thérapeutique soit adapté, la présence d’une pathologie cancéreuse active constitue un critère majeur de non-assurance pour les assurances crédit, en raison des incertitudes sanitaires persistantes et du coût élevé des soins associés. Ces facteurs combinés rendent l’évaluation du risque trop élevée pour une couverture standard, justifiant ainsi une recommandation de rejet.",
+  "scoring_report": "========================================================================\nRAPPORT DE SCORING — ASSURANCE CRÉDIT\n========================================================================\nDemande        : REQ_CLIENT_44_114_1774757016240\nAnalyse ID     : f8eb0757-6e00-4399-8a94-7862fb7a651f\nDate           : 2026-03-29T04:03:36.924639+00:00\n\nDÉCISION IA    : REJETÉ\nMOTIF          : Raison de santé\n\n────────────────────────────────────────────────────────────────────────\nJUSTIFICATION MÉDICALE (générée par IA — revue agent obligatoire)\n────────────────────────────────────────────────────────────────────────\nLe rapport médical révèle un diagnostic confirmé de cancer nécessitant une prise en charge spécialisée, ce qui représente une condition médicale grave et potentiellement invalidante. Cette maladie active impose des soins continus, des traitements potentiellement lourds (chimiothérapie, radiothérapie ou chirurgie) ainsi qu’un suivi médical régulier, souvent associé à un risque accru de complications à court et moyen terme. Bien que le protocole thérapeutique soit adapté, la présence d’une pathologie cancéreuse active constitue un critère majeur de non-assurance pour les assurances crédit, en raison des incertitudes sanitaires persistantes et du coût élevé des soins associés. Ces facteurs combinés rendent l’évaluation du risque trop élevée pour une couverture standard, justifiant ainsi une recommandation de rejet.\n\n────────────────────────────────────────────────────────────────────────\n⚠  Ce crédit est REJETÉ pour motif de santé selon l'analyse du rapport\n   médical. La décision finale appartient à l'agent.\n\n========================================================================\nFIN DU RAPPORT\n========================================================================",
+  "extraction_method": "pdf_text",
+  "ocr_confidence": null,
+  "low_ocr_confidence": false,
+  "flags": [
+    "serious_keywords_detected"
+  ],
+  "warnings": [],
+  "error": null,
+  "created_at": "2026-03-29T04:03:36.924639+00:00"
+}

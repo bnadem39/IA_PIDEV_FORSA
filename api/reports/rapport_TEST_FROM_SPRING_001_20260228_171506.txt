@@ -1,0 +1,125 @@
+================================================================================
+RAPPORT D'ANALYSE DE RISQUE DE FRAUDE
+================================================================================
+
+Client ID: TEST_FROM_SPRING_001
+Date: 2026-02-28 17:15:06
+Généré par: Système AI d'Analyse de Risque v2.0
+
+────────────────────────────────────────────────────────────────────────────────
+📊 SYNTHÈSE EXECUTIVE
+────────────────────────────────────────────────────────────────────────────────
+
+Profil de risque CRITIQUE pour le client TEST_FROM_SPRING_001
+
+Score de risque 99.5% (CRITIQUE), 2 alerte(s), 4 anomalie(s), 1 point(s) fort(s).
+
+ÉVALUATION:
+Cette évaluation a été générée en mode fallback sans appel à un LLM. Le score de risque indique un niveau critique avec 2 alerte(s) et 4 anomalie(s) détectées. Les points forts identifiés (1) permettent de nuancer le risque mais ne remplacent pas une analyse humaine détaillée.
+
+DÉCISION RECOMMANDÉE: INVESTIGATION_APPROFONDIE
+NIVEAU D'URGENCE: IMMEDIATE
+
+────────────────────────────────────────────────────────────────────────────────
+📈 DONNÉES SYSTÈME
+────────────────────────────────────────────────────────────────────────────────
+
+Score de Risque: 99.51%
+Classification: HIGH
+
+Alertes (2):
+  • Retards de paiement élevés (28.5 jours en moyenne)
+  • Instabilité de paiement importante (0.82)
+
+Anomalies (4):
+  • Transactions depuis des pays à haut risque
+  • Transactions nocturnes inhabituelles
+  • Modifications multiples du profil (5 changements récents)
+  • Changement de revenu suspect (175.0%)
+
+Points Forts (1):
+  • Client actif avec transactions régulières
+
+Profil Client:
+  • client_id: TEST_FROM_SPRING_001
+  • avg_delay_days: 28.50
+  • payment_instability: 0.82
+  • credit_utilization: 0.45
+  • monthly_transaction_count: 52
+  • transaction_amount_std: 1850.00
+  • high_risk_country_transaction: 1
+  • unusual_night_transaction: 1
+  • address_changed: 1
+  • phone_changed: 1
+  • email_changed: 1
+  • country_changed: 1
+  • income_change_percentage: 175.00
+  • employment_changed: 1
+
+────────────────────────────────────────────────────────────────────────────────
+🔍 ANALYSE DÉTAILLÉE
+────────────────────────────────────────────────────────────────────────────────
+
+ALERTES:
+Les alertes suivantes ont été relevées : Retards de paiement élevés (28.5 jours en moyenne); Instabilité de paiement importante (0.82)
+
+COMPORTEMENT:
+Le comportement de paiement et les transactions sont évalués à partir des données disponibles. En l'absence d'analyse LLM, cette section reste générique et doit être complétée par un analyste.
+
+RED FLAGS FRAUDE:
+Des signaux de fraude potentiels sont présents et doivent faire l'objet d'un examen complémentaire.
+
+ÉLÉMENTS ATTÉNUANTS:
+Les éléments suivants contribuent à atténuer le risque : Client actif avec transactions régulières
+
+────────────────────────────────────────────────────────────────────────────────
+💡 RECOMMANDATIONS
+────────────────────────────────────────────────────────────────────────────────
+
+ACTIONS IMMÉDIATES:
+  • Vérifier l'identité du client et la cohérence des informations fournies.
+  • Passer en revue les dernières transactions inhabituelles s'il y a des alertes ou anomalies.
+
+ACTIONS COURT TERME:
+  • Planifier une revue manuelle du dossier par un analyste risque.
+  • Mettre en place des seuils d'alerte renforcés sur ce client pendant la période d'observation.
+
+CONDITIONS DE RÉÉVALUATION:
+  • Réévaluer le dossier à la prochaine mise à jour des données comportementales.
+  • Mettre à jour l'analyse dès qu'un outil d'IA devient disponible ou qu'une nouvelle politique de risque est appliquée.
+
+────────────────────────────────────────────────────────────────────────────────
+📊 VISUALISATIONS SUGGÉRÉES
+────────────────────────────────────────────────────────────────────────────────
+
+1. GAUGE - Jauge du score de risque global
+   Description: Visualisation du score de risque du client sur une échelle de 0 à 100%.
+   X: Niveau de risque | Y: Intensité
+   Utilité: Permet de visualiser rapidement la position du client par rapport aux seuils de risque.
+
+────────────────────────────────────────────────────────────────────────────────
+⚖️  DÉCISION FINALE
+────────────────────────────────────────────────────────────────────────────────
+
+VERDICT:
+Dossier à très haut risque nécessitant une investigation approfondie avant toute décision.
+
+JUSTIFICATION:
+Cette décision est basée sur des règles statiques de scoring et ne tient pas compte d'une analyse sémantique avancée. Elle doit être complétée par un jugement humain, en particulier pour les dossiers à risque élevé ou comportant de nombreuses anomalies.
+
+NIVEAU DE CONFIANCE: ELEVE
+
+PROCHAINES ÉTAPES:
+Soumettre le dossier au comité de risque ou à un analyste dédié pour validation finale.
+
+────────────────────────────────────────────────────────────────────────────────
+ℹ️  MÉTADONNÉES
+────────────────────────────────────────────────────────────────────────────────
+
+Modèle: fallback_statique (regles_statiques)
+Généré: 2026-02-28T17:15:06.983674
+Client: TEST_FROM_SPRING_001
+
+================================================================================
+FIN DU RAPPORT
+================================================================================

@@ -1,0 +1,19 @@
+{
+  "analysis_id": "b68a5cf4-e0a9-40d8-8fb7-a4cded20a44c",
+  "request_id": "REQ_CLIENT_44_93_1772378065515",
+  "status": "OCR_FAILED",
+  "ai_result": null,
+  "rating": null,
+  "is_reject": false,
+  "rejection_report": null,
+  "scoring_report": "ERREUR EXTRACTION — cannot identify image file <_io.BytesIO object at 0x000001F4C34A1B70>",
+  "extraction_method": "unknown",
+  "ocr_confidence": null,
+  "low_ocr_confidence": false,
+  "flags": [
+    "ocr_failed"
+  ],
+  "warnings": [],
+  "error": "cannot identify image file <_io.BytesIO object at 0x000001F4C34A1B70>",
+  "created_at": "2026-03-01T15:14:26.820224+00:00"
+}

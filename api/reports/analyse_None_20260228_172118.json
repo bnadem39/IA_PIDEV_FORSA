@@ -1,0 +1,109 @@
+{
+  "client_data": {
+    "client_id": null,
+    "avg_delay_days": 0.0,
+    "payment_instability": 0.0,
+    "credit_utilization": 0.45,
+    "monthly_transaction_count": 10,
+    "transaction_amount_std": 274.0519168642576,
+    "high_risk_country_transaction": 0,
+    "unusual_night_transaction": 0,
+    "address_changed": 0,
+    "phone_changed": 0,
+    "email_changed": 0,
+    "country_changed": 0,
+    "income_change_percentage": 0.0,
+    "employment_changed": 0
+  },
+  "system_data": {
+    "client_id": null,
+    "risk_score": 0.05,
+    "risk_category": "LOW",
+    "alerts": [],
+    "alert_count": 0,
+    "anomalies": [],
+    "anomaly_count": 0,
+    "strengths": [
+      "Paiements réguliers et à temps",
+      "Comportement de paiement stable"
+    ],
+    "client_data": {
+      "client_id": null,
+      "avg_delay_days": 0.0,
+      "payment_instability": 0.0,
+      "credit_utilization": 0.45,
+      "monthly_transaction_count": 10,
+      "transaction_amount_std": 274.0519168642576,
+      "high_risk_country_transaction": 0,
+      "unusual_night_transaction": 0,
+      "address_changed": 0,
+      "phone_changed": 0,
+      "email_changed": 0,
+      "country_changed": 0,
+      "income_change_percentage": 0.0,
+      "employment_changed": 0
+    }
+  },
+  "llm_analysis": {
+    "synthese_executive": {
+      "titre": "Profil de risque FAIBLE pour le client None",
+      "resume_une_phrase": "Score de risque 0.1% (FAIBLE), 0 alerte(s), 0 anomalie(s), 2 point(s) fort(s).",
+      "evaluation_risque_narrative": "Cette évaluation a été générée en mode fallback sans appel à un LLM. Le score de risque indique un niveau faible avec 0 alerte(s) et 0 anomalie(s) détectées. Les points forts identifiés (2) permettent de nuancer le risque mais ne remplacent pas une analyse humaine détaillée.",
+      "decision_recommandee": "APPROUVER",
+      "niveau_urgence": "MOYENNE"
+    },
+    "analyse_detaillee": {
+      "analyse_alertes": "Aucune alerte spécifique n'a été relevée sur ce dossier.",
+      "analyse_comportementale": "Le comportement de paiement et les transactions sont évalués à partir des données disponibles. En l'absence d'analyse LLM, cette section reste générique et doit être complétée par un analyste.",
+      "red_flags_fraude": "Aucun signal de fraude majeur n'a été identifié par les règles statiques.",
+      "elements_attenuants": "Les éléments suivants contribuent à atténuer le risque : Paiements réguliers et à temps; Comportement de paiement stable"
+    },
+    "recommandations": {
+      "actions_immediates": [
+        "Vérifier l'identité du client et la cohérence des informations fournies.",
+        "Passer en revue les dernières transactions inhabituelles s'il y a des alertes ou anomalies."
+      ],
+      "actions_court_terme": [
+        "Planifier une revue manuelle du dossier par un analyste risque.",
+        "Mettre en place des seuils d'alerte renforcés sur ce client pendant la période d'observation."
+      ],
+      "conditions_reevaluation": [
+        "Réévaluer le dossier à la prochaine mise à jour des données comportementales.",
+        "Mettre à jour l'analyse dès qu'un outil d'IA devient disponible ou qu'une nouvelle politique de risque est appliquée."
+      ]
+    },
+    "decision_finale": {
+      "verdict": "Risque globalement maîtrisé, le dossier peut être accepté sous conditions usuelles.",
+      "justification": "Cette décision est basée sur des règles statiques de scoring et ne tient pas compte d'une analyse sémantique avancée. Elle doit être complétée par un jugement humain, en particulier pour les dossiers à risque élevé ou comportant de nombreuses anomalies.",
+      "niveau_confiance": "ELEVE",
+      "prochaines_etapes": "Soumettre le dossier au comité de risque ou à un analyste dédié pour validation finale."
+    },
+    "graphiques_suggeres": [
+      {
+        "type": "gauge",
+        "titre": "Jauge du score de risque global",
+        "description": "Visualisation du score de risque du client sur une échelle de 0 à 100%.",
+        "axe_x": "Niveau de risque",
+        "axe_y": "Intensité",
+        "utilite": "Permet de visualiser rapidement la position du client par rapport aux seuils de risque."
+      }
+    ],
+    "metadata": {
+      "generated_at": "2026-02-28T17:21:18.768481",
+      "provider": "fallback_statique",
+      "model": "regles_statiques",
+      "client_id": null,
+      "risk_score": 0.05
+    }
+  },
+  "risk_prediction": {
+    "risk_probability": 0.0005,
+    "risk_category": "LOW",
+    "risk_factors": [
+      "transaction_amount_std",
+      "income_change_percentage",
+      "avg_delay_days"
+    ],
+    "client_id": null
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "analysis_id": "e75651ae-c190-4260-98be-a12f81b5b839",
+  "request_id": "REQ_CLIENT_44_109_1774755773200",
+  "status": "DONE",
+  "ai_result": "REJECT",
+  "rating": null,
+  "is_reject": true,
+  "rejection_report": "Le rapport médical révèle un diagnostic confirmé de cancer nécessitant une prise en charge spécialisée, ce qui constitue une contre-indication majeure pour l’obtention d’un contrat d’assurance crédit. La présence d’une maladie cancéreuse active et son traitement prolongé entraînent des risques significatifs pour la stabilité financière du débiteur, notamment en raison des coûts imprévus liés aux soins, des complications possibles et de l’impact potentiel sur sa capacité à honorer ses engagements contractuels. Bien que le suivi médical soit strictement respecté, cette condition médicale grave et son contexte thérapeutique prolongé justifient une évaluation plus approfondie du profil de risque avant toute décision d’assurance. Par conséquent, la recommandation initiale est celle d’un rejet pour ces raisons médicales critiques.",
+  "scoring_report": "========================================================================\nRAPPORT DE SCORING — ASSURANCE CRÉDIT\n========================================================================\nDemande        : REQ_CLIENT_44_109_1774755773200\nAnalyse ID     : e75651ae-c190-4260-98be-a12f81b5b839\nDate           : 2026-03-29T03:42:53.932494+00:00\n\nDÉCISION IA    : REJETÉ\nMOTIF          : Raison de santé\n\n────────────────────────────────────────────────────────────────────────\nJUSTIFICATION MÉDICALE (générée par IA — revue agent obligatoire)\n────────────────────────────────────────────────────────────────────────\nLe rapport médical révèle un diagnostic confirmé de cancer nécessitant une prise en charge spécialisée, ce qui constitue une contre-indication majeure pour l’obtention d’un contrat d’assurance crédit. La présence d’une maladie cancéreuse active et son traitement prolongé entraînent des risques significatifs pour la stabilité financière du débiteur, notamment en raison des coûts imprévus liés aux soins, des complications possibles et de l’impact potentiel sur sa capacité à honorer ses engagements contractuels. Bien que le suivi médical soit strictement respecté, cette condition médicale grave et son contexte thérapeutique prolongé justifient une évaluation plus approfondie du profil de risque avant toute décision d’assurance. Par conséquent, la recommandation initiale est celle d’un rejet pour ces raisons médicales critiques.\n\n────────────────────────────────────────────────────────────────────────\n⚠  Ce crédit est REJETÉ pour motif de santé selon l'analyse du rapport\n   médical. La décision finale appartient à l'agent.\n\n========================================================================\nFIN DU RAPPORT\n========================================================================",
+  "extraction_method": "pdf_text",
+  "ocr_confidence": null,
+  "low_ocr_confidence": false,
+  "flags": [
+    "serious_keywords_detected"
+  ],
+  "warnings": [],
+  "error": null,
+  "created_at": "2026-03-29T03:42:53.932494+00:00"
+}

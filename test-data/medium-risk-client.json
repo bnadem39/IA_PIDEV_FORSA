@@ -1,0 +1,16 @@
+{
+  "client_id": "CLIENT_MEDIUM_RISK_001",
+  "avg_delay_days": 12.3,
+  "payment_instability": 0.48,
+  "monthly_transaction_count": 35,
+  "transaction_amount_std": 920.0,
+  "high_risk_country_transaction": 1,
+  "unusual_night_transaction": 0,
+  "address_changed": 1,
+  "phone_changed": 0,
+  "email_changed": 1,
+  "country_changed": 0,
+  "income_change_percentage": 45.0,
+  "employment_changed": 0,
+  "recent_credit_requests": 4
+}

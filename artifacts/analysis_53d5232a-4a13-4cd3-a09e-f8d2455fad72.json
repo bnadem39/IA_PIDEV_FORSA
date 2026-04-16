@@ -1,0 +1,19 @@
+{
+  "analysis_id": "53d5232a-4a13-4cd3-a09e-f8d2455fad72",
+  "request_id": "REQ_CLIENT_44_92_1772376397299",
+  "status": "OCR_FAILED",
+  "ai_result": null,
+  "rating": null,
+  "is_reject": false,
+  "rejection_report": null,
+  "scoring_report": "ERREUR EXTRACTION — pytesseract and Pillow are required for OCR. Run: pip install pytesseract Pillow",
+  "extraction_method": "unknown",
+  "ocr_confidence": null,
+  "low_ocr_confidence": false,
+  "flags": [
+    "ocr_failed"
+  ],
+  "warnings": [],
+  "error": "pytesseract and Pillow are required for OCR. Run: pip install pytesseract Pillow",
+  "created_at": "2026-03-01T14:46:41.316570+00:00"
+}

@@ -1,0 +1,122 @@
+================================================================================
+RAPPORT D'ANALYSE DE RISQUE DE FRAUDE
+================================================================================
+
+Client ID: None
+Date: 2026-02-28 17:21:18
+Généré par: Système AI d'Analyse de Risque v2.0
+
+────────────────────────────────────────────────────────────────────────────────
+📊 SYNTHÈSE EXECUTIVE
+────────────────────────────────────────────────────────────────────────────────
+
+Profil de risque FAIBLE pour le client None
+
+Score de risque 0.1% (FAIBLE), 0 alerte(s), 0 anomalie(s), 2 point(s) fort(s).
+
+ÉVALUATION:
+Cette évaluation a été générée en mode fallback sans appel à un LLM. Le score de risque indique un niveau faible avec 0 alerte(s) et 0 anomalie(s) détectées. Les points forts identifiés (2) permettent de nuancer le risque mais ne remplacent pas une analyse humaine détaillée.
+
+DÉCISION RECOMMANDÉE: APPROUVER
+NIVEAU D'URGENCE: MOYENNE
+
+────────────────────────────────────────────────────────────────────────────────
+📈 DONNÉES SYSTÈME
+────────────────────────────────────────────────────────────────────────────────
+
+Score de Risque: 0.05%
+Classification: LOW
+
+Alertes (0):
+  • Aucun
+
+Anomalies (0):
+  • Aucun
+
+Points Forts (2):
+  • Paiements réguliers et à temps
+  • Comportement de paiement stable
+
+Profil Client:
+  • client_id: None
+  • avg_delay_days: 0.00
+  • payment_instability: 0.00
+  • credit_utilization: 0.45
+  • monthly_transaction_count: 10
+  • transaction_amount_std: 274.05
+  • high_risk_country_transaction: 0
+  • unusual_night_transaction: 0
+  • address_changed: 0
+  • phone_changed: 0
+  • email_changed: 0
+  • country_changed: 0
+  • income_change_percentage: 0.00
+  • employment_changed: 0
+
+────────────────────────────────────────────────────────────────────────────────
+🔍 ANALYSE DÉTAILLÉE
+────────────────────────────────────────────────────────────────────────────────
+
+ALERTES:
+Aucune alerte spécifique n'a été relevée sur ce dossier.
+
+COMPORTEMENT:
+Le comportement de paiement et les transactions sont évalués à partir des données disponibles. En l'absence d'analyse LLM, cette section reste générique et doit être complétée par un analyste.
+
+RED FLAGS FRAUDE:
+Aucun signal de fraude majeur n'a été identifié par les règles statiques.
+
+ÉLÉMENTS ATTÉNUANTS:
+Les éléments suivants contribuent à atténuer le risque : Paiements réguliers et à temps; Comportement de paiement stable
+
+────────────────────────────────────────────────────────────────────────────────
+💡 RECOMMANDATIONS
+────────────────────────────────────────────────────────────────────────────────
+
+ACTIONS IMMÉDIATES:
+  • Vérifier l'identité du client et la cohérence des informations fournies.
+  • Passer en revue les dernières transactions inhabituelles s'il y a des alertes ou anomalies.
+
+ACTIONS COURT TERME:
+  • Planifier une revue manuelle du dossier par un analyste risque.
+  • Mettre en place des seuils d'alerte renforcés sur ce client pendant la période d'observation.
+
+CONDITIONS DE RÉÉVALUATION:
+  • Réévaluer le dossier à la prochaine mise à jour des données comportementales.
+  • Mettre à jour l'analyse dès qu'un outil d'IA devient disponible ou qu'une nouvelle politique de risque est appliquée.
+
+────────────────────────────────────────────────────────────────────────────────
+📊 VISUALISATIONS SUGGÉRÉES
+────────────────────────────────────────────────────────────────────────────────
+
+1. GAUGE - Jauge du score de risque global
+   Description: Visualisation du score de risque du client sur une échelle de 0 à 100%.
+   X: Niveau de risque | Y: Intensité
+   Utilité: Permet de visualiser rapidement la position du client par rapport aux seuils de risque.
+
+────────────────────────────────────────────────────────────────────────────────
+⚖️  DÉCISION FINALE
+────────────────────────────────────────────────────────────────────────────────
+
+VERDICT:
+Risque globalement maîtrisé, le dossier peut être accepté sous conditions usuelles.
+
+JUSTIFICATION:
+Cette décision est basée sur des règles statiques de scoring et ne tient pas compte d'une analyse sémantique avancée. Elle doit être complétée par un jugement humain, en particulier pour les dossiers à risque élevé ou comportant de nombreuses anomalies.
+
+NIVEAU DE CONFIANCE: ELEVE
+
+PROCHAINES ÉTAPES:
+Soumettre le dossier au comité de risque ou à un analyste dédié pour validation finale.
+
+────────────────────────────────────────────────────────────────────────────────
+ℹ️  MÉTADONNÉES
+────────────────────────────────────────────────────────────────────────────────
+
+Modèle: fallback_statique (regles_statiques)
+Généré: 2026-02-28T17:21:18.768481
+Client: None
+
+================================================================================
+FIN DU RAPPORT
+================================================================================

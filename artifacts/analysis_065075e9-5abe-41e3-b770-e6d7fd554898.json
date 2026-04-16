@@ -1,0 +1,19 @@
+{
+  "analysis_id": "065075e9-5abe-41e3-b770-e6d7fd554898",
+  "request_id": "REQ_CLIENT_44_113_1774756274397",
+  "status": "DONE",
+  "ai_result": "REJECT",
+  "rating": null,
+  "is_reject": true,
+  "rejection_report": "Le rapport médical révèle un diagnostic confirmé de cancer nécessitant une prise en charge spécialisée, ce qui constitue une condition médicale critique et imprévue ayant un impact majeur sur la capacité du patient à assumer ses engagements financiers actuels. Cette maladie active entraîne des coûts médicaux élevés et prolongés, ainsi que des perturbations significatives dans sa routine quotidienne et sa capacité de travail. Les recommandations incluent également un suivi régulier en oncologie et potentiellement une thérapie ou une chimiothérapie, ce qui augmente les risques financiers pour le patient à moyen terme. Ces facteurs combinés rendent l’évaluation du risque d’impayement actuelle inacceptable pour notre système de crédit insurance, justifiant ainsi la recommandation de rejet.",
+  "scoring_report": "========================================================================\nRAPPORT DE SCORING — ASSURANCE CRÉDIT\n========================================================================\nDemande        : REQ_CLIENT_44_113_1774756274397\nAnalyse ID     : 065075e9-5abe-41e3-b770-e6d7fd554898\nDate           : 2026-03-29T03:51:15.492366+00:00\n\nDÉCISION IA    : REJETÉ\nMOTIF          : Raison de santé\n\n────────────────────────────────────────────────────────────────────────\nJUSTIFICATION MÉDICALE (générée par IA — revue agent obligatoire)\n────────────────────────────────────────────────────────────────────────\nLe rapport médical révèle un diagnostic confirmé de cancer nécessitant une prise en charge spécialisée, ce qui constitue une condition médicale critique et imprévue ayant un impact majeur sur la capacité du patient à assumer ses engagements financiers actuels. Cette maladie active entraîne des coûts médicaux élevés et prolongés, ainsi que des perturbations significatives dans sa routine quotidienne et sa capacité de travail. Les recommandations incluent également un suivi régulier en oncologie et potentiellement une thérapie ou une chimiothérapie, ce qui augmente les risques financiers pour le patient à moyen terme. Ces facteurs combinés rendent l’évaluation du risque d’impayement actuelle inacceptable pour notre système de crédit insurance, justifiant ainsi la recommandation de rejet.\n\n────────────────────────────────────────────────────────────────────────\n⚠  Ce crédit est REJETÉ pour motif de santé selon l'analyse du rapport\n   médical. La décision finale appartient à l'agent.\n\n========================================================================\nFIN DU RAPPORT\n========================================================================",
+  "extraction_method": "pdf_text",
+  "ocr_confidence": null,
+  "low_ocr_confidence": false,
+  "flags": [
+    "serious_keywords_detected"
+  ],
+  "warnings": [],
+  "error": null,
+  "created_at": "2026-03-29T03:51:15.492366+00:00"
+}

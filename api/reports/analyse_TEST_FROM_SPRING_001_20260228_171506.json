@@ -1,0 +1,116 @@
+{
+  "client_data": {
+    "client_id": "TEST_FROM_SPRING_001",
+    "avg_delay_days": 28.5,
+    "payment_instability": 0.82,
+    "credit_utilization": 0.45,
+    "monthly_transaction_count": 52,
+    "transaction_amount_std": 1850.0,
+    "high_risk_country_transaction": 1,
+    "unusual_night_transaction": 1,
+    "address_changed": 1,
+    "phone_changed": 1,
+    "email_changed": 1,
+    "country_changed": 1,
+    "income_change_percentage": 175.0,
+    "employment_changed": 1
+  },
+  "system_data": {
+    "client_id": "TEST_FROM_SPRING_001",
+    "risk_score": 99.51,
+    "risk_category": "HIGH",
+    "alerts": [
+      "Retards de paiement élevés (28.5 jours en moyenne)",
+      "Instabilité de paiement importante (0.82)"
+    ],
+    "alert_count": 2,
+    "anomalies": [
+      "Transactions depuis des pays à haut risque",
+      "Transactions nocturnes inhabituelles",
+      "Modifications multiples du profil (5 changements récents)",
+      "Changement de revenu suspect (175.0%)"
+    ],
+    "anomaly_count": 4,
+    "strengths": [
+      "Client actif avec transactions régulières"
+    ],
+    "client_data": {
+      "client_id": "TEST_FROM_SPRING_001",
+      "avg_delay_days": 28.5,
+      "payment_instability": 0.82,
+      "credit_utilization": 0.45,
+      "monthly_transaction_count": 52,
+      "transaction_amount_std": 1850.0,
+      "high_risk_country_transaction": 1,
+      "unusual_night_transaction": 1,
+      "address_changed": 1,
+      "phone_changed": 1,
+      "email_changed": 1,
+      "country_changed": 1,
+      "income_change_percentage": 175.0,
+      "employment_changed": 1
+    }
+  },
+  "llm_analysis": {
+    "synthese_executive": {
+      "titre": "Profil de risque CRITIQUE pour le client TEST_FROM_SPRING_001",
+      "resume_une_phrase": "Score de risque 99.5% (CRITIQUE), 2 alerte(s), 4 anomalie(s), 1 point(s) fort(s).",
+      "evaluation_risque_narrative": "Cette évaluation a été générée en mode fallback sans appel à un LLM. Le score de risque indique un niveau critique avec 2 alerte(s) et 4 anomalie(s) détectées. Les points forts identifiés (1) permettent de nuancer le risque mais ne remplacent pas une analyse humaine détaillée.",
+      "decision_recommandee": "INVESTIGATION_APPROFONDIE",
+      "niveau_urgence": "IMMEDIATE"
+    },
+    "analyse_detaillee": {
+      "analyse_alertes": "Les alertes suivantes ont été relevées : Retards de paiement élevés (28.5 jours en moyenne); Instabilité de paiement importante (0.82)",
+      "analyse_comportementale": "Le comportement de paiement et les transactions sont évalués à partir des données disponibles. En l'absence d'analyse LLM, cette section reste générique et doit être complétée par un analyste.",
+      "red_flags_fraude": "Des signaux de fraude potentiels sont présents et doivent faire l'objet d'un examen complémentaire.",
+      "elements_attenuants": "Les éléments suivants contribuent à atténuer le risque : Client actif avec transactions régulières"
+    },
+    "recommandations": {
+      "actions_immediates": [
+        "Vérifier l'identité du client et la cohérence des informations fournies.",
+        "Passer en revue les dernières transactions inhabituelles s'il y a des alertes ou anomalies."
+      ],
+      "actions_court_terme": [
+        "Planifier une revue manuelle du dossier par un analyste risque.",
+        "Mettre en place des seuils d'alerte renforcés sur ce client pendant la période d'observation."
+      ],
+      "conditions_reevaluation": [
+        "Réévaluer le dossier à la prochaine mise à jour des données comportementales.",
+        "Mettre à jour l'analyse dès qu'un outil d'IA devient disponible ou qu'une nouvelle politique de risque est appliquée."
+      ]
+    },
+    "decision_finale": {
+      "verdict": "Dossier à très haut risque nécessitant une investigation approfondie avant toute décision.",
+      "justification": "Cette décision est basée sur des règles statiques de scoring et ne tient pas compte d'une analyse sémantique avancée. Elle doit être complétée par un jugement humain, en particulier pour les dossiers à risque élevé ou comportant de nombreuses anomalies.",
+      "niveau_confiance": "ELEVE",
+      "prochaines_etapes": "Soumettre le dossier au comité de risque ou à un analyste dédié pour validation finale."
+    },
+    "graphiques_suggeres": [
+      {
+        "type": "gauge",
+        "titre": "Jauge du score de risque global",
+        "description": "Visualisation du score de risque du client sur une échelle de 0 à 100%.",
+        "axe_x": "Niveau de risque",
+        "axe_y": "Intensité",
+        "utilite": "Permet de visualiser rapidement la position du client par rapport aux seuils de risque."
+      }
+    ],
+    "metadata": {
+      "generated_at": "2026-02-28T17:15:06.983674",
+      "provider": "fallback_statique",
+      "model": "regles_statiques",
+      "client_id": "TEST_FROM_SPRING_001",
+      "risk_score": 99.51
+    }
+  },
+  "risk_prediction": {
+    "risk_probability": 0.9951,
+    "risk_category": "HIGH",
+    "risk_factors": [
+      "transaction_amount_std",
+      "income_change_percentage",
+      "avg_delay_days"
+    ],
+    "client_id": "TEST_FROM_SPRING_001"
+  }
+}

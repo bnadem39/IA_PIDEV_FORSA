@@ -1,0 +1,19 @@
+{
+  "analysis_id": "8e375202-fcdf-4aba-b6db-85b7ea9ee6da",
+  "request_id": "REQ_CLIENT_44_111_1774756164002",
+  "status": "DONE",
+  "ai_result": "REJECT",
+  "rating": null,
+  "is_reject": true,
+  "rejection_report": "Ce rapport médical révèle un diagnostic confirmé de cancer, nécessitant une prise en charge spécialisée et prolongée, ce qui constitue un facteur majeur d’évaluation à risque élevé pour la santé du patient. La nature grave et imprévisible de cette maladie, ainsi que les recommandations strictes concernant le suivi thérapeutique et psychologique, rendent la situation incompatible avec une assurance crédit à court ou moyen terme. Les coûts potentiels liés aux traitements et aux complications médicales, combinés au risque accru d’invalidité ou de décès prématuré, justifient pleinement ce rejet pour les besoins en couverture financière actuelle.",
+  "scoring_report": "========================================================================\nRAPPORT DE SCORING — ASSURANCE CRÉDIT\n========================================================================\nDemande        : REQ_CLIENT_44_111_1774756164002\nAnalyse ID     : 8e375202-fcdf-4aba-b6db-85b7ea9ee6da\nDate           : 2026-03-29T03:49:24.720549+00:00\n\nDÉCISION IA    : REJETÉ\nMOTIF          : Raison de santé\n\n────────────────────────────────────────────────────────────────────────\nJUSTIFICATION MÉDICALE (générée par IA — revue agent obligatoire)\n────────────────────────────────────────────────────────────────────────\nCe rapport médical révèle un diagnostic confirmé de cancer, nécessitant une prise en charge spécialisée et prolongée, ce qui constitue un facteur majeur d’évaluation à risque élevé pour la santé du patient. La nature grave et imprévisible de cette maladie, ainsi que les recommandations strictes concernant le suivi thérapeutique et psychologique, rendent la situation incompatible avec une assurance crédit à court ou moyen terme. Les coûts potentiels liés aux traitements et aux complications médicales, combinés au risque accru d’invalidité ou de décès prématuré, justifient pleinement ce rejet pour les besoins en couverture financière actuelle.\n\n────────────────────────────────────────────────────────────────────────\n⚠  Ce crédit est REJETÉ pour motif de santé selon l'analyse du rapport\n   médical. La décision finale appartient à l'agent.\n\n========================================================================\nFIN DU RAPPORT\n========================================================================",
+  "extraction_method": "pdf_text",
+  "ocr_confidence": null,
+  "low_ocr_confidence": false,
+  "flags": [
+    "serious_keywords_detected"
+  ],
+  "warnings": [],
+  "error": null,
+  "created_at": "2026-03-29T03:49:24.720549+00:00"
+}

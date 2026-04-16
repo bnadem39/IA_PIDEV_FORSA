@@ -1,0 +1,19 @@
+{
+  "analysis_id": "90dea07d-cfca-4b72-9566-24dabb7d6f5f",
+  "request_id": "REQ_CLIENT_4_7_1774968153047",
+  "status": "DONE",
+  "ai_result": "REJECT",
+  "rating": null,
+  "is_reject": true,
+  "rejection_report": "Le rapport médical révèle un diagnostic confirmé de cancer nécessitant une prise en charge spécialisée, ce qui constitue une condition médicale grave et imprévisible ayant un impact significatif sur la capacité du patient à honorer ses engagements financiers. Le traitement et les soins associés, incluant des protocoles potentiellement prolongés ou invasifs, peuvent entraîner des interruptions temporaires ou permanentes de son activité professionnelle. En raison de cette situation critique et de l’incertitude liée au pronostic, le risque financier accru pour la société assureuse justifie une recommandation de rejet pour ce dossier. Une telle exclusion permet d’éviter toute exposition inutile aux aléas liés à un état de santé aussi complexe.",
+  "scoring_report": "========================================================================\nRAPPORT DE SCORING — ASSURANCE CRÉDIT\n========================================================================\nDemande        : REQ_CLIENT_4_7_1774968153047\nAnalyse ID     : 90dea07d-cfca-4b72-9566-24dabb7d6f5f\nDate           : 2026-03-31T14:42:33.863681+00:00\n\nDÉCISION IA    : REJETÉ\nMOTIF          : Raison de santé\n\n────────────────────────────────────────────────────────────────────────\nJUSTIFICATION MÉDICALE (générée par IA — revue agent obligatoire)\n────────────────────────────────────────────────────────────────────────\nLe rapport médical révèle un diagnostic confirmé de cancer nécessitant une prise en charge spécialisée, ce qui constitue une condition médicale grave et imprévisible ayant un impact significatif sur la capacité du patient à honorer ses engagements financiers. Le traitement et les soins associés, incluant des protocoles potentiellement prolongés ou invasifs, peuvent entraîner des interruptions temporaires ou permanentes de son activité professionnelle. En raison de cette situation critique et de l’incertitude liée au pronostic, le risque financier accru pour la société assureuse justifie une recommandation de rejet pour ce dossier. Une telle exclusion permet d’éviter toute exposition inutile aux aléas liés à un état de santé aussi complexe.\n\n────────────────────────────────────────────────────────────────────────\n⚠  Ce crédit est REJETÉ pour motif de santé selon l'analyse du rapport\n   médical. La décision finale appartient à l'agent.\n\n========================================================================\nFIN DU RAPPORT\n========================================================================",
+  "extraction_method": "pdf_text",
+  "ocr_confidence": null,
+  "low_ocr_confidence": false,
+  "flags": [
+    "serious_keywords_detected"
+  ],
+  "warnings": [],
+  "error": null,
+  "created_at": "2026-03-31T14:42:33.863681+00:00"
+}

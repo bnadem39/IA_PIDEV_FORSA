@@ -1,0 +1,17 @@
+{
+  "analysis_id": "23d504a8-83f0-4d3b-a583-139db79ef9f0",
+  "request_id": "REQ_CLIENT_44_125_1774835140880",
+  "status": "DONE",
+  "ai_result": "0.5",
+  "rating": 0.5,
+  "is_reject": false,
+  "rejection_report": null,
+  "scoring_report": "========================================================================\nRAPPORT DE SCORING — ASSURANCE CRÉDIT\n========================================================================\nDemande        : REQ_CLIENT_44_125_1774835140880\nAnalyse ID     : 23d504a8-83f0-4d3b-a583-139db79ef9f0\nDate           : 2026-03-30T01:45:41.937038+00:00\n\nDÉCISION IA    : TAUX ATTRIBUÉ\nTAUX           : 0.5\nCATÉGORIE      : Aucune maladie / bilan normal\n\n────────────────────────────────────────────────────────────────────────\nINTERPRÉTATION\n────────────────────────────────────────────────────────────────────────\nLe rapport médical a été analysé par le système IA.\nTaux de surprime santé recommandé : 0.5 (plage 0.5 – 3.5).\nCatégorie de risque santé         : Aucune maladie / bilan normal.\n\nLa validation finale appartient à l'agent.\n\n========================================================================\nFIN DU RAPPORT\n========================================================================",
+  "extraction_method": "pdf_text",
+  "ocr_confidence": null,
+  "low_ocr_confidence": false,
+  "flags": [],
+  "warnings": [],
+  "error": null,
+  "created_at": "2026-03-30T01:45:41.937038+00:00"
+}

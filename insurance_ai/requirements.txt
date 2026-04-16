@@ -1,0 +1,27 @@
+# Credit Insurance AI Microservice — Dependencies
+
+# Web framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+
+# LM Studio / OpenAI SDK (same as parent project)
+openai>=2.0.0
+
+# PDF text extraction
+pypdf>=4.0.0
+
+# OCR (requires Tesseract binary — see README)
+pytesseract>=0.3.13
+Pillow>=10.0.0
+
+# Scanned PDF → images (requires poppler — see README)
+pdf2image>=1.17.0
+
+# Scanned PDF → images (fallback without poppler)
+PyMuPDF>=1.24.0
+
+# Data validation
+pydantic>=2.7.0
+
+# Environment variables
+python-dotenv>=1.0.0

@@ -1,0 +1,39 @@
+# ====================================================================
+# Fraud Detection System - Python Dependencies
+# ====================================================================
+
+# Core Data Science Libraries
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# API Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Model Explainability (Optional - for SHAP integration)
+shap>=0.43.0
+
+# LLM Integration (LM Studio — API compatible OpenAI)
+openai>=1.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# PDF Generation
+reportlab>=4.0.0
+
+# Utilities
+python-multipart>=0.0.6
+httpx>=0.27.0
+
+# Document processing (insurance AI)
+pypdf>=4.0.0
+pytesseract>=0.3.10
+pdf2image>=1.17.0
+Pillow>=10.0.0
+PyMuPDF>=1.24.0

@@ -1,0 +1,16 @@
+{
+  "client_id": "CLIENT_LOW_RISK_001",
+  "avg_delay_days": 1.8,
+  "payment_instability": 0.12,
+  "monthly_transaction_count": 28,
+  "transaction_amount_std": 280.0,
+  "high_risk_country_transaction": 0,
+  "unusual_night_transaction": 0,
+  "address_changed": 0,
+  "phone_changed": 0,
+  "email_changed": 0,
+  "country_changed": 0,
+  "income_change_percentage": 8.5,
+  "employment_changed": 0,
+  "recent_credit_requests": 0
+}

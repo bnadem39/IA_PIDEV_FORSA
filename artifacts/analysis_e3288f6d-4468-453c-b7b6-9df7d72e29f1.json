@@ -1,0 +1,19 @@
+{
+  "analysis_id": "e3288f6d-4468-453c-b7b6-9df7d72e29f1",
+  "request_id": "REQ_CLIENT_44_117_1774831934449",
+  "status": "DONE",
+  "ai_result": "REJECT",
+  "rating": null,
+  "is_reject": true,
+  "rejection_report": "Le rapport médical révèle un diagnostic confirmé de cancer nécessitant une prise en charge spécialisée, ce qui constitue une contre-indication majeure pour l’adoption d’une assurance crédit. La maladie active et son traitement à long terme – incluant des soins réguliers en oncologie ainsi que des protocoles potentiellement coûteux – augmentent significativement les risques financiers et médicaux pour le porteur du contrat. Bien que le suivi soit strictement encadré, la persistance de cette condition médicale implique une instabilité potentielle dans l’état de santé future, ce qui rend l’évaluation d’un risque acceptable par notre système de scoring inappropriée à ce stade. Par conséquent, la recommandation est de rejeter cette demande en raison des implications significatives sur le profil de crédit et les coûts associés.",
+  "scoring_report": "========================================================================\nRAPPORT DE SCORING — ASSURANCE CRÉDIT\n========================================================================\nDemande        : REQ_CLIENT_44_117_1774831934449\nAnalyse ID     : e3288f6d-4468-453c-b7b6-9df7d72e29f1\nDate           : 2026-03-30T00:52:15.755108+00:00\n\nDÉCISION IA    : REJETÉ\nMOTIF          : Raison de santé\n\n────────────────────────────────────────────────────────────────────────\nJUSTIFICATION MÉDICALE (générée par IA — revue agent obligatoire)\n────────────────────────────────────────────────────────────────────────\nLe rapport médical révèle un diagnostic confirmé de cancer nécessitant une prise en charge spécialisée, ce qui constitue une contre-indication majeure pour l’adoption d’une assurance crédit. La maladie active et son traitement à long terme – incluant des soins réguliers en oncologie ainsi que des protocoles potentiellement coûteux – augmentent significativement les risques financiers et médicaux pour le porteur du contrat. Bien que le suivi soit strictement encadré, la persistance de cette condition médicale implique une instabilité potentielle dans l’état de santé future, ce qui rend l’évaluation d’un risque acceptable par notre système de scoring inappropriée à ce stade. Par conséquent, la recommandation est de rejeter cette demande en raison des implications significatives sur le profil de crédit et les coûts associés.\n\n────────────────────────────────────────────────────────────────────────\n⚠  Ce crédit est REJETÉ pour motif de santé selon l'analyse du rapport\n   médical. La décision finale appartient à l'agent.\n\n========================================================================\nFIN DU RAPPORT\n========================================================================",
+  "extraction_method": "pdf_text",
+  "ocr_confidence": null,
+  "low_ocr_confidence": false,
+  "flags": [
+    "serious_keywords_detected"
+  ],
+  "warnings": [],
+  "error": null,
+  "created_at": "2026-03-30T00:52:15.755108+00:00"
+}
